@@ -9,3 +9,9 @@ function weight(){
     const convertedWeight = (weight * 2.2).toFixed(1);
     document.getElementById("pds").value = convertedWeight;
 }
+
+function distance(){
+    const distance = document.getElementById("km").value;
+    const convertedDistance = (distance * 0.62137).toFixed(1);
+    document.getElementById("miles").value = convertedDistance;
+}
