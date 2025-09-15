@@ -1,0 +1,125 @@
+body{
+    margin: 10px;
+    background-color: black;
+}
+
+#home{
+    margin-top: -1cm;
+    margin-left: -1cm;
+    margin-right: -1cm;
+    padding-bottom: 2cm;
+    padding-top: 2cm;
+    background-color: #483355;
+}
+
+header{
+    font-size: 30px;
+    color: lightblue;
+    float: left;
+    padding-left: 2cm;
+}
+
+nav{
+    float: right;
+    padding-right: 1cm;
+}
+
+.top-menu{
+    color: rgb(27, 18, 18);
+    background-color: rgb(202, 202, 221);
+    margin: 10px;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 10px 0 10px 0 ;
+}
+
+.top-menu:hover{
+    color: rgb(0, 0, 0);
+    font-weight: bolder;
+    background-color: lightcyan;
+    cursor: pointer;
+}
+
+#all-conversion-sections{
+    justify-content: center;
+    display: grid;
+}
+
+figure{
+    float: left;
+    justify-items: auto;
+    width: 200px;
+}
+
+img{
+    width: 200px;
+}
+
+figcaption{
+    color: black;
+    font-size: 17px;
+    text-align: center;
+}
+
+.convert-button{
+    font-size: 20px;
+    border: transparent;
+    border-radius: 40px;
+    width: fit-content;
+    background-color: lightgreen;
+    padding: 0 15px 0 15px;
+}
+
+.convert-button:hover{
+    cursor: pointer;
+}
+
+.convertion-container{
+    border-top: solid ;
+    border-top-width: 20px;
+    border-radius: 10px;
+    background-color: white;
+    width: 600px;
+    height: 400px;
+    display: flex;
+    margin: 25px 0 25px 50px;
+}
+
+#temperature{
+    border-top-color: green;
+}
+
+#weight{
+    border-top-color: coral;
+}
+
+#distance{
+    border-top-color: cyan;
+}
+
+legend{
+    font-size: 30px;
+    font-weight: bolder;
+}
+
+#go-home{
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100%;
+    background-color: cyan;
+    display: flex;
+    position: fixed;
+    bottom: 40px;
+    left: 0;
+}
+
+#home-button{
+    width: 30px;
+}
+
+footer{
+    background-color: lightpink;
+    margin-top: 20px;
+}
