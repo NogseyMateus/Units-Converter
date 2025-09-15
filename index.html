@@ -30,7 +30,7 @@
                 <legend>Temperature</legend>
                 <label for="Temperature">Celsius</label> <br/>
                 <input type="number" id="c"> <br/>
-                <button id="temperature" class="convert-button"> Convert </button> <br/>
+                <button id="temperature" class="convert-button" onclick="temperature()"> Convert </button> <br/>
                 <input type="number" id="f"> <br/>
                 <label for="Temperature">Fahrenheit</label>
               </fieldset>
@@ -51,9 +51,9 @@
               <fieldset>
                 <legend>Weight</legend>
                 <label for="Weight">KG</label> <br/>
-                <input type="number"> <br/>
-                <button id="weight" class="convert-button"> Convert </button>  <br/>
-                <input type="number">  <br/>
+                <input type="number" id="kg"> <br/>
+                <button id="weight" class="convert-button" onclick="weight()"> Convert </button>  <br/>
+                <input type="number" id="pds">  <br/>
                 <label for="Weight">Pounds</label>    
               </fieldset>
               <aside>
@@ -91,5 +91,6 @@
       </a>
     </div>
     <footer>Learn more about HTML and CSS as a part of IBM Fullstack Cloud Developer Certification</footer>
+    <script src="script.js"></script>
   </body>
 </html>
